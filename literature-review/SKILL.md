@@ -1,6 +1,12 @@
 ---
 name: literature-review
-description: 学术论文阅读与文献综述生成。支持单篇精读、多篇比较、方向综述三种模式。Use when user provides academic papers (PDF/CAJ/link/DOI/title), asks to compare papers, or requests a literature review on a research topic. 当用户提供论文、要求比较论文、或请求写文献综述时使用。
+description: 用于学术论文精读、多篇论文比较、研究方向综述和结构化文献综述输出。支持自动识别任务模式，按证据分级标注结论可信度。Use when reviewing academic papers, comparing studies, or generating literature review summaries.
+license: Apache-2.0
+compatibility: Designed for Claude Code and compatible agent-skill clients. Uses built-in file, web, and shell tools only; no external runtime dependency.
+metadata:
+  author: ZYJ
+  version: "1.0.0"
+  updated: "2026-05-03"
 ---
 
 # 文献阅读与综述生成
