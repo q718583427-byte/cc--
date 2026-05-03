@@ -1,0 +1,83 @@
+{
+  "task_mode": "single_paper | multi_paper_comparison | direction_survey",
+  "language": "zh-CN | en-US",
+  "source_scope": "user_provided | web_enhanced | mixed",
+  "paper_pool": [
+    {
+      "paper_id": "",
+      "title": "",
+      "authors": [],
+      "year": null,
+      "source": "",
+      "url": "",
+      "content_available": "full_text | abstract_only | metadata_only",
+      "research_question": "",
+      "core_method": "",
+      "dataset": [],
+      "evaluation_metrics": [],
+      "main_results": "",
+      "core_contribution": "",
+      "limitations": [],
+      "role_in_survey": "background | classic | improvement | controversial | frontier"
+    }
+  ],
+  "output_form": "complete | table_only | outline_only | body_only",
+  "target_length": "short | standard | long",
+  "organization_mode": "classification | timeline | hybrid",
+  "single_paper_output": {
+    "basic_info": {
+      "title": "",
+      "authors": [],
+      "year": null,
+      "source": ""
+    },
+    "one_sentence_summary": "",
+    "research_question": "",
+    "core_method": "",
+    "experiment_design": "",
+    "main_conclusions": [],
+    "limitations": [],
+    "role_in_survey": ""
+  },
+  "multi_paper_comparison_output": {
+    "topic_definition": "",
+    "literature_scope": "",
+    "comparison_table": [
+      {
+        "paper_id": "",
+        "title": "",
+        "research_question": "",
+        "method_category": "",
+        "dataset": [],
+        "metrics": [],
+        "key_findings": "",
+        "pros": [],
+        "cons": [],
+        "applicable_scenarios": []
+      }
+    ],
+    "method_taxonomy": {},
+    "core_consensus": [],
+    "major_divergences": [],
+    "limitation_summary": "",
+    "summary": ""
+  },
+  "direction_survey_output": {
+    "research_background": "",
+    "literature_scope_note": "",
+    "research_trend": "",
+    "method_evolution": {},
+    "representative_work_comparison": [],
+    "challenges_and_trends": [],
+    "potential_future_directions": [],
+    "references_to_verify": [],
+    "unverified_items": []
+  },
+  "confidence_flags": {
+    "fully_verified": [],
+    "cross_paper_induction": [],
+    "unverified": []
+  },
+  "risk_warnings": [],
+  "next_action": "continue | confirm_outline | user_feedback_required | complete"
+}
