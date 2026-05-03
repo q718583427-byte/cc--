@@ -85,9 +85,9 @@ Step 8: 边界与风险提示
 
 | 工具 | 用途 |
 |-----|------|
-| `web_search` | 建立或补全文献候选池（优先使用 Google Scholar、Semantic Scholar、arXiv 等学术检索站点） |
-| `browser` | 获取论文全文、详细摘要或网页补充信息 |
-| `exec` | 解析 CAJ / CNKI 文档并提取正文与元数据（通过 `{baseDir}/scripts/` 下的解析脚本）；默认先走直接 PDF 文本提取，OCR 仅作显式回退 |
+| `WebSearch` | 建立或补全文献候选池（优先使用 Google Scholar、Semantic Scholar、arXiv 等学术检索站点） |
+| `WebFetch` | 获取论文全文、详细摘要或网页补充信息 |
+| `Bash` | PDF 文本提取等辅助任务，OCR 仅作显式回退 |
 
 ### 联网原则
 - 以学术检索优先，不以通用网页搜索替代
